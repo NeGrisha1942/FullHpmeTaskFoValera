@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+body{
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.4), 
+        rgba(0, 0, 0, 0.4)
+    ), url(./img/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    padding: 0 150px;
+}
+header{
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+.header-wrapper{
+    display: grid;
+    width: 100%;
+    align-items: center;
+    grid-template-columns: auto 1fr auto;
+}
+.logo{
+    background-color: #1EA59A;
+    width: 40px;
+    height: 40px;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 60px;
+    cursor: pointer;
+}
+.logo span{
+    font-weight: 600;
+    font-size: 18px;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-right: 700px;
+}
+.nav a{
+    color: #FFFFFF;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+.nav a:hover{
+    transform: scale(1.20);
+}
+.socials{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+.socials img{
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.socials img:hover{
+    transform: translateY(-5px)
+
+}
+.section-wrapper{
+    color: white;
+    width: 631px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    text-align: center;
+}
+.section-wrapper span{
+    font-size: 16px;
+}
+.section-wrapper h1{
+    font-weight: 600;
+    font-size: 70px;
+}
+button{
+    width: 200px;
+    height: 60px;
+    background-color: transparent;
+    border-style: solid;
+    color: white;
+    border-radius: 2px;
+    border-color: white;
+    border-radius: 5px;
+    font-weight: 600x;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+button:hover{
+    transform: translateY(-5px)
+}
+.section-text{
+    margin-top: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.svg-deactivate{
+    background-color: gray;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.section-svg{
+    width: 50px;
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+.section-svg .activate{
+    background-color: white;
+}
+.section-wrapper-svg{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 300px;
+}
